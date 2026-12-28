@@ -14,8 +14,6 @@ public final class Main {
         Dispatcher system = Scenario.createSystem(network);
 
         System.out.println("GRIDCARE    /    Power outage repair crew dispatch");
-        System.out.println("Unit 19     /    Student " + Scenario.STUDENT_ID);
-        System.out.println("Training simulation. Times are examples. Data lasts for this session.");
 
         for (RoadNetwork.Road road : network.roads()) {
             if (road.closed()) {
